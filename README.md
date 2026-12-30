@@ -10,8 +10,8 @@ I help supply chain teams see what's really happening and spend less time on man
 
 - [Inventory Stockout Dashboard](https://hossainsowrob.github.io/projects/stockout-dashboard.html): a three-page Power BI report, with an interactive demo on made-up data
 - [Requisition Alignment Automation](https://hossainsowrob.github.io/projects/requisition-automation.html): Python and Power Automate, saving about 75 minutes of manual work a day
-- [Supply Chain Decision Analysis](https://github.com/hossainsowrob/supply-chain-decision-analysis): 180,000+ shipment records analyzed in Python
-- [Walmart Weekly Sales Forecast](https://github.com/hossainsowrob/walmart-weekly-sales-forecast): Prophet forecast with a Power BI dashboard
+- [Supply Chain Decision Analysis](https://github.com/hossainsowrob/supply-chain-decision-analysis): 65,752 orders analyzed in Python to find where shipping runs late
+- [Walmart Weekly Sales Forecast](https://github.com/hossainsowrob/walmart-weekly-sales-forecast): Prophet forecast tested on 26 hidden weeks, with a Power BI dashboard
 - [CSBS Community Bank Case Study](https://github.com/hossainsowrob/CSBS-Community-Bank-Case-Study): Top 15 of 35 teams nationally
 
 ## Tools
